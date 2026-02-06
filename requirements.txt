@@ -1,0 +1,36 @@
+fastapi==0.109.0
+uvicorn[standard]==0.27.0
+requests==2.31.0
+pydantic==2.5.0
+```
+
+### 2.4 Crear `.gitignore` en la raíz del proyecto
+```
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+.venv
+
+# Flutter
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.pub/
+build/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Env
+.env
